@@ -14,8 +14,8 @@
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Le Dé Rouge — accueil"><span class="brand-mark" aria-hidden="true"><img src="assets/icons/icône_logo-hexagone.webp" alt=""></span><span>Le Dé Rouge</span></a>
-      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button>
+      <a class="brand" href="index.html" aria-label="Le Dé Rouge — accueil"><span class="brand-mark" aria-hidden="true"><img src="assets/icons/logo-hexagone.svg" alt=""></span><span>Le Dé Rouge</span></a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-navigation" aria-expanded="false"><img src="assets/icons/menu.svg" alt=""></button>
       <nav class="site-nav" id="site-navigation" aria-label="Navigation principale"><ul>
         <li><a href="jeux.html">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul></nav>
@@ -65,25 +65,26 @@
               <label for="consent">J’accepte que mes données servent uniquement à traiter ma demande.</label>
             </div>
             <div class="form-field form-field--full">
-              <button class="button" type="submit">Envoyer le message</button>
+              <button class="button" type="submit">Envoyer le message <img class="button-icon" src="assets/icons/fleche.svg" alt=""></button>
             </div>
           </form>
         </div>
         <aside class="contact-card">
           <h2>Nous trouver</h2>
           <address>
-            <p>7 place des Halles<br>25400 Audincourt</p>
-            <p>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</p>
-            <p><a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a><br><a href="tel:+33353010033">03 53 01 00 33</a></p>
+            <p class="contact-detail"><img src="assets/icons/lieu.svg" alt=""><span>7 place des Halles<br>25400 Audincourt</span></p>
+            <p class="contact-detail"><img src="assets/icons/horloge.svg" alt=""><span>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</span></p>
+            <p class="contact-detail"><img src="assets/icons/courriel.svg" alt=""><a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a></p>
+            <p class="contact-detail"><img src="assets/icons/telephone.svg" alt=""><a href="tel:+33353010033">03 53 01 00 33</a></p>
           </address>
-          <p><a href="https://www.openstreetmap.org/search?query=7%20place%20des%20Halles%2C%2025400%20Audincourt" target="_blank" rel="noopener noreferrer">Ouvrir le plan d’accès</a></p>
+          <p><a class="contact-detail" href="https://www.openstreetmap.org/search?query=7%20place%20des%20Halles%2C%2025400%20Audincourt" target="_blank" rel="noopener noreferrer"><img src="assets/icons/lieu.svg" alt="">Ouvrir le plan d’accès</a></p>
         </aside>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
-        <section><h2>Le Dé Rouge</h2><p>Ludothèque associative</p><p>7 place des Halles,<br>25400 Audincourt</p></section>
-        <section><h2>Nous trouver</h2><p>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</p><p><a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a><br><a href="tel:+33353010033">03 53 01 00 33</a></p></section>
+        <section><h2 class="footer-brand"><img src="assets/icons/logo-hexagone.svg" alt="">Le Dé Rouge</h2><p>Ludothèque associative</p><p>7 place des Halles,<br>25400 Audincourt</p></section>
+        <section><h2>Nous trouver</h2><p>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</p><p><a class="footer-contact" href="mailto:bonjour@lederouge.fr"><img src="assets/icons/courriel.svg" alt="">bonjour@lederouge.fr</a><br><a class="footer-contact" href="tel:+33353010033"><img src="assets/icons/telephone.svg" alt="">03 53 01 00 33</a></p></section>
         <nav aria-label="Navigation de pied de page"><h2>Explorer</h2><ul class="footer-links"><li><a href="jeux.html">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></nav>
       </div>
       <div class="footer-bottom"><div class="wrap"><p>© 2027 Le Dé Rouge — association loi 1901</p></div></div>

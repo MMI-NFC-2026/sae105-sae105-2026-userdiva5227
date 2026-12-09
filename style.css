@@ -111,19 +111,14 @@ textarea {
 
 .brand-mark {
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
   place-items: center;
-  border: 2px solid var(--ink);
-  border-radius: 9px;
-  background: var(--red);
-  box-shadow: 3px 3px 0 var(--ink);
-  color: white;
 }
 
-.brand-mark svg {
-  width: 27px;
-  height: 27px;
+.brand-mark img {
+  width: 24px;
+  height: 24px;
 }
 
 .site-nav ul {
@@ -943,8 +938,8 @@ figcaption {
   }
 
   .brand-mark {
-    width: 38px;
-    height: 38px;
+    width: 32px;
+    height: 32px;
   }
 
   .card-grid,

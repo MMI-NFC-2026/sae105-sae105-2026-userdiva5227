@@ -11,9 +11,9 @@
   --line: #c9b99a;
   --shadow: 5px 5px 0 var(--ink);
   --shadow-small: 3px 3px 0 var(--ink);
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: "Trebuchet MS", Arial, sans-serif;
-  font-family: var(--sans);
+  --font-body: "Work Sans", sans-serif;
+  --font-heading: "Rubik", sans-serif;
+  font-family: var(--font-body);
   color: var(--ink);
   background: var(--paper);
   font-synthesis: none;
@@ -102,7 +102,7 @@ textarea {
   align-items: center;
   gap: 0.7rem;
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 1.3rem;
   font-weight: 700;
   text-decoration: none;
@@ -209,7 +209,7 @@ p {
 h1,
 h2,
 h3 {
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   line-height: 1.12;
 }
 
@@ -440,7 +440,7 @@ h3 {
   place-items: center;
   background: var(--gold);
   content: counter(step);
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 1.2rem;
   font-weight: 700;
 }
@@ -450,7 +450,7 @@ h3 {
   margin: 0 auto;
   border-left: 5px solid var(--red);
   padding: 0.5rem 0 0.5rem 1.5rem;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   line-height: 1.35;
 }
@@ -459,7 +459,7 @@ h3 {
   display: block;
   margin-top: 1rem;
   color: var(--muted);
-  font-family: var(--sans);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   font-style: normal;
 }
@@ -534,7 +534,7 @@ h3 {
 
 .filter-form legend {
   padding-inline: 0.4rem;
-  font-family: var(--serif);
+  font-family: var(--font-body);
   font-size: 1.2rem;
   font-weight: 700;
 }
@@ -715,7 +715,7 @@ figcaption {
   display: grid;
   min-height: 100px;
   place-items: center;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 700;
   text-align: center;

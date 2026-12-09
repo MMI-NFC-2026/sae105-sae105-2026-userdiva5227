@@ -20,6 +20,21 @@
   text-rendering: optimizeLegibility;
 }
 
+@font-face {
+  font-family: "Rubik";
+  font-style: normal;
+  font-weight: 600;
+  src: url("fonts/rubik-v30-latin-600.woff2") format("woff2"),
+      url("fonts/rubik-v30-latin-600.woff") format("woff");
+}
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("fonts/work-sans-v17-latin-400.woff2") format("woff2"),
+    url("fonts/work-sans-v17-latin-400.woff") format("woff");
+}
+
 * {
   box-sizing: border-box;
 }

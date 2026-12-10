@@ -699,29 +699,53 @@ h3 {
   gap: 0.5rem;
 }
 
-.carousel-next {
+.home-page .carousel-controls {
   display: flex;
-  width: 76px;
-  min-height: 52px;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.home-page .carousel-control {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 48px;
   align-items: center;
   justify-content: center;
-  margin-top: 24px;
   border: 2px solid var(--ink);
   border-radius: 999px;
   padding: 12px 24px;
-  box-shadow: 4px 4px 0 var(--ink);
-  background: transparent;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
   cursor: pointer;
 }
 
-.carousel-next img {
-  width: 24px;
-  height: 24px;
+.home-page .carousel-previous {
+  border-color: var(--muted);
+  background: transparent;
+  color: var(--muted);
 }
 
-.carousel-next:disabled {
+.home-page .carousel-previous:not(:disabled) {
+  border-color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.home-page .carousel-next {
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.home-page .carousel-control:disabled {
+  border-color: var(--muted);
+  box-shadow: none;
+  background: transparent;
+  color: var(--muted);
   cursor: not-allowed;
-  opacity: 0.55;
 }
 
 .home-page .steps {

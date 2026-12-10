@@ -188,6 +188,40 @@ main {
   margin-inline: auto;
 }
 
+.ludotheque-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-block: 1rem 3rem;
+}
+
+.ludotheque-page .breadcrumbs,
+.ludotheque-page .page-intro {
+  padding: 0;
+}
+
+.ludotheque-page h1 {
+  max-width: none;
+  margin-bottom: 1.5rem;
+  font-size: 3.125rem;
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.ludotheque-page h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2.375rem;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.ludotheque-page .lead {
+  margin-bottom: 0;
+  color: #5a5245;
+  font-size: 1.3125rem;
+  line-height: 1.45;
+}
+
 .section {
   padding-block: clamp(3.5rem, 7vw, 6rem);
 }
@@ -357,12 +391,25 @@ h3 {
   margin-inline: auto;
 }
 
+.carousel-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: #5a5245;
+  font-size: 0.875rem;
+}
+
+.carousel-hint img {
+  width: 18px;
+  height: 18px;
+}
+
 .carousel-track {
   display: flex;
-  gap: 1.5rem;
+  gap: 0.75rem;
   overflow-x: auto;
-  margin: -0.75rem;
-  padding: 0.75rem;
+  padding: 0 0.5rem 0.5rem 0;
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
@@ -374,65 +421,39 @@ h3 {
 }
 
 .carousel-slide {
-  flex: 0 0 100%;
+  flex: 0 0 280px;
   scroll-snap-align: start;
 }
 
-.carousel-controls {
-  display: grid;
-  grid-template-columns: 48px 1fr 48px;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 1rem;
+.featured-carousel .game-card {
+  height: 335px;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 6px 6px 0 #1c1a17;
+  background: #fbf1dc;
 }
 
-.carousel-dots {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
+.featured-carousel .game-card__image {
+  height: 176px;
+  aspect-ratio: auto;
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
 }
 
-.carousel-dot {
-  width: 12px;
-  height: 12px;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 0;
-  background: var(--paper);
-  cursor: pointer;
-  transition: width 180ms ease, background-color 180ms ease;
+.featured-carousel .game-card__body {
+  flex: 1;
+  gap: 0.5rem;
+  padding: 1rem 1rem 1.5rem;
 }
 
-.carousel-dot[aria-current="true"] {
-  width: 28px;
-  background: var(--gold);
+.featured-carousel .game-card__body h3 {
+  margin-bottom: 0;
+  font-size: 21px;
+  line-height: 1.25;
 }
 
-.carousel-control {
-  display: grid;
-  width: 48px;
-  height: 48px;
-  border: 2px solid var(--ink);
-  border-radius: 50%;
-  box-shadow: var(--shadow-small);
-  background: var(--gold);
-  place-items: center;
-  cursor: pointer;
-}
-
-.carousel-control img {
-  width: 24px;
-  height: 24px;
-}
-
-.carousel-control--previous img {
-  transform: rotate(180deg);
-}
-
-.carousel-control:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
+.featured-carousel .tag {
+  margin-bottom: 0;
 }
 
 .game-card {
@@ -511,10 +532,22 @@ h3 {
   font-size: 0.9rem;
 }
 
+.featured-carousel .game-card__meta {
+  gap: 0.5rem;
+  margin: 0;
+  padding-top: 0;
+  color: #5a5245;
+  font-size: 0.875rem;
+}
+
 .game-card__meta span {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+}
+
+.featured-carousel .game-card__meta span {
+  gap: 0.5rem;
 }
 
 .game-card__meta img {
@@ -773,39 +806,131 @@ figcaption {
 }
 
 .story-copy {
-  max-width: 760px;
+  max-width: none;
 }
 
-.video-placeholder {
-  display: grid;
-  min-height: 280px;
-  margin-top: 1.5rem;
-  border: 3px solid var(--ink);
-  border-radius: 6px;
-  box-shadow: var(--shadow);
-  place-items: center;
-  padding: 2rem;
-  background: var(--green);
-  color: white;
+.ludotheque-page .story-copy p {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.ludotheque-page .story-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.ludotheque-media {
+  width: 100%;
+  margin: 0;
+}
+
+.ludotheque-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1121 / 589;
+  object-fit: cover;
+  background: #000;
+}
+
+.video-note {
+  margin: 0;
+  border-radius: 14px;
+  padding: 0.5rem 0.75rem;
+  background: #f2dfb4;
+  color: #5a5245;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.video-note p {
+  margin: 0;
+}
+
+.story-quote {
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 14px;
+  padding: 1.5rem;
+  background: #183d3d;
+  color: #fbf1dc;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.story-quote cite {
+  margin-top: 0;
+  color: #fbf1dc;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.team-list span {
+  color: #5a5245;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.partners-note {
+  margin-bottom: 1.5rem;
+  color: #5a5245;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.ludotheque-page .partner-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ludotheque-page .partner-card {
+  display: flex;
+  min-height: 96px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  border-radius: 14px;
+  padding: 0.625rem 0.75rem;
+  background: #fbf1dc;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.45;
   text-align: center;
 }
 
-.video-placeholder p {
-  max-width: 580px;
+.partner-card__icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  place-items: center;
 }
 
-.video-placeholder__icon {
-  width: 24px;
-  height: 24px;
-  filter: brightness(0) invert(1);
-}
-
-.video-placeholder a {
-  color: #fff1bd;
-}
-
-.video-placeholder .eyebrow {
-  color: #fff0bc;
+.partner-card__icon img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
 }
 
 .team-grid,
@@ -892,6 +1017,17 @@ figcaption {
 
 .contact-card address {
   font-style: normal;
+}
+
+.contact-map {
+  margin: 0 0 1.5rem;
+}
+
+.contact-map img {
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
 }
 
 .contact-detail {
@@ -1093,6 +1229,14 @@ figcaption {
 @media (max-width: 520px) {
   .wrap {
     width: min(100% - 2rem, 1160px);
+  }
+
+  .ludotheque-page {
+    width: calc(100% - 3rem);
+  }
+
+  .featured-carousel {
+    width: min(100%, 312px);
   }
 
   .brand {

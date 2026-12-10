@@ -103,6 +103,18 @@ const carouselTrack = document.querySelector(".carousel-track");
 
 if (carouselTrack) {
   const slides = Array.from(carouselTrack.querySelectorAll(".carousel-slide"));
+  const nextButton = document.querySelector(".carousel-next");
+
+  const getCurrentIndex = () => {
+    const trackLeft = carouselTrack.getBoundingClientRect().left;
+    return slides.reduce((closestIndex, slide, index) => {
+      const distance = Math.abs(slide.getBoundingClientRect().left - trackLeft);
+      const closestDistance = Math.abs(
+        slides[closestIndex].getBoundingClientRect().left - trackLeft,
+      );
+      return distance < closestDistance ? index : closestIndex;
+    }, 0);
+  };
 
   carouselTrack.addEventListener("keydown", (event) => {
     if (
@@ -113,14 +125,7 @@ if (carouselTrack) {
     }
 
     event.preventDefault();
-    const trackLeft = carouselTrack.getBoundingClientRect().left;
-    const currentIndex = slides.reduce((closestIndex, slide, index) => {
-      const distance = Math.abs(slide.getBoundingClientRect().left - trackLeft);
-      const closestDistance = Math.abs(
-        slides[closestIndex].getBoundingClientRect().left - trackLeft,
-      );
-      return distance < closestDistance ? index : closestIndex;
-    }, 0);
+    const currentIndex = getCurrentIndex();
     const direction = event.key === "ArrowRight" ? 1 : -1;
     const nextIndex = Math.max(
       0,
@@ -132,4 +137,31 @@ if (carouselTrack) {
 
     carouselTrack.scrollBy({ left: distance, behavior: "smooth" });
   });
+
+  if (nextButton) {
+    const updateNextButton = () => {
+      nextButton.disabled =
+        carouselTrack.scrollLeft + carouselTrack.clientWidth >=
+        carouselTrack.scrollWidth - 1;
+    };
+
+    nextButton.addEventListener("click", () => {
+      const currentIndex = getCurrentIndex();
+      const nextSlide = slides[currentIndex + 1];
+
+      if (nextSlide) {
+        carouselTrack.scrollBy({
+          left:
+            nextSlide.getBoundingClientRect().left -
+            slides[currentIndex].getBoundingClientRect().left,
+          behavior: "smooth",
+        });
+      }
+    });
+
+    carouselTrack.addEventListener("scroll", updateNextButton, {
+      passive: true,
+    });
+    updateNextButton();
+  }
 }

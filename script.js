@@ -167,3 +167,100 @@ if (carouselTrack) {
   carouselTrack.addEventListener("scroll", updateButtons, { passive: true });
   updateButtons();
 }
+
+const detailImage = document.querySelector(".detail-grid .detail-image");
+
+if (detailImage) {
+  const photoImages = Array.from(
+    document.querySelectorAll(".detail-grid .detail-image, .gallery img"),
+  );
+  const viewer = document.createElement("dialog");
+  viewer.className = "photo-viewer";
+  viewer.setAttribute("aria-label", "Visionneuse de photos");
+
+  const closeButton = document.createElement("button");
+  closeButton.className = "photo-viewer__button photo-viewer__close";
+  closeButton.type = "button";
+  closeButton.textContent = "Fermer";
+  closeButton.setAttribute("aria-label", "Fermer la photo agrandie");
+
+  const image = document.createElement("img");
+  image.className = "photo-viewer__image";
+
+  const caption = document.createElement("p");
+  caption.className = "photo-viewer__caption";
+  caption.setAttribute("aria-live", "polite");
+
+  const controls = document.createElement("div");
+  controls.className = "photo-viewer__controls";
+
+  const previousButton = document.createElement("button");
+  previousButton.className = "photo-viewer__button";
+  previousButton.type = "button";
+  previousButton.textContent = "Photo précédente";
+
+  const nextButton = document.createElement("button");
+  nextButton.className = "photo-viewer__button";
+  nextButton.type = "button";
+  nextButton.textContent = "Photo suivante";
+
+  controls.append(previousButton, nextButton);
+  viewer.append(closeButton, image, caption, controls);
+  document.body.append(viewer);
+
+  let currentPhotoIndex = 0;
+
+  const showPhoto = (index) => {
+    const photo = photoImages[index];
+    if (!photo) return;
+
+    currentPhotoIndex = index;
+    image.src = photo.currentSrc || photo.src;
+    image.alt = photo.alt;
+
+    const figure = photo.closest("figure");
+    const photoCaption = figure?.querySelector("figcaption")?.textContent.trim();
+    caption.textContent = photoCaption || "";
+    caption.hidden = !photoCaption;
+
+    previousButton.disabled = index === 0;
+    nextButton.disabled = index === photoImages.length - 1;
+  };
+
+  photoImages.forEach((photo, index) => {
+    photo.tabIndex = 0;
+    photo.setAttribute("role", "button");
+    photo.setAttribute("aria-label", `Agrandir : ${photo.alt}`);
+    photo.addEventListener("click", () => {
+      showPhoto(index);
+      viewer.showModal();
+      closeButton.focus();
+    });
+    photo.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        showPhoto(index);
+        viewer.showModal();
+        closeButton.focus();
+      }
+    });
+  });
+
+  previousButton.addEventListener("click", () => {
+    showPhoto(currentPhotoIndex - 1);
+  });
+  nextButton.addEventListener("click", () => {
+    showPhoto(currentPhotoIndex + 1);
+  });
+  closeButton.addEventListener("click", () => viewer.close());
+  viewer.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft" && currentPhotoIndex > 0) {
+      showPhoto(currentPhotoIndex - 1);
+    } else if (
+      event.key === "ArrowRight" &&
+      currentPhotoIndex < photoImages.length - 1
+    ) {
+      showPhoto(currentPhotoIndex + 1);
+    }
+  });
+}

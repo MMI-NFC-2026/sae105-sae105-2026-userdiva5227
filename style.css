@@ -1079,6 +1079,71 @@ figcaption {
   object-fit: cover;
 }
 
+.detail-grid .detail-image,
+.gallery img {
+  cursor: zoom-in;
+}
+
+.photo-viewer {
+  width: min(1100px, calc(100% - 2rem));
+  max-width: none;
+  max-height: calc(100dvh - 2rem);
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--ink);
+  color: white;
+}
+
+.photo-viewer::backdrop {
+  background: rgb(0 0 0 / 82%);
+}
+
+.photo-viewer__close {
+  display: block;
+  margin-left: auto;
+}
+
+.photo-viewer__image {
+  width: auto;
+  max-width: 100%;
+  max-height: 70dvh;
+  margin: 0.75rem auto;
+  object-fit: contain;
+}
+
+.photo-viewer__caption {
+  margin: 0.5rem 0 1rem;
+  color: white;
+  text-align: center;
+}
+
+.photo-viewer__controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.photo-viewer__button {
+  min-height: 44px;
+  border: 2px solid var(--gold);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: white;
+  cursor: pointer;
+}
+
+.photo-viewer__button:hover:not(:disabled) {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.photo-viewer__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 .story-copy {
   max-width: none;
 }

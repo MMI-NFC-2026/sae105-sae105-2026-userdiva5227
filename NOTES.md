@@ -19,7 +19,13 @@ variables de couleurs non respectées
 ## L’accessibilité
 
 ## Le poids des pages
+police woff2
+vidéos mp4 compressées
+img jpg
+icones en svg
 
 ## Le JavaScript
+besoin de s'entraîner plus et noter chaque élément pour ne rien oublier
 
 ## L’IA
+Utilisation pour aller + vite et corriger le code cassé

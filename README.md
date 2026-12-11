@@ -12,7 +12,7 @@
 
 - **Nom** : Alizee CASTRO
 - **Groupe** : Gr C1
-- **URL du site** :
+- **URL du site** : https://le-de-rouge.castro-alizee.fr/
 - **URL Figma** : https://www.figma.com/design/WQDGN5culP8nrZzZQRNDyb
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

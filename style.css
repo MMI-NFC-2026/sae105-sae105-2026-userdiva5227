@@ -1,14 +1,24 @@
 :root {
   color-scheme: light;
-  --paper: #f7f0df;
-  --paper-deep: #eee2c9;
-  --ink: #29231d;
-  --muted: #62594e;
-  --red: #b83226;
+  --color-cream: #fbf1dc;
+  --color-black: #1c1a17;
+  --color-brown: #5a5245;
+  --color-red: #b8391f;
+  --color-yellow: #f1b434;
+  --color-sand: #f2dfb4;
+  --color-navy: #183d3d;
+  --color-emerald: #1f6f6b;
+  --color-beige-20: rgb(245 237 227 / 20%);
+  --color-green: #2e6b4f;
+  --paper: var(--color-cream);
+  --paper-deep: var(--color-sand);
+  --ink: var(--color-black);
+  --muted: var(--color-brown);
+  --red: var(--color-red);
   --red-dark: #8e241c;
-  --gold: #e3b94f;
-  --green: #475b42;
-  --footer: #183d3d;
+  --gold: var(--color-yellow);
+  --green: var(--color-green);
+  --footer: var(--color-navy);
   --line: #c9b99a;
   --shadow: 5px 5px 0 var(--ink);
   --shadow-small: 3px 3px 0 var(--ink);
@@ -49,15 +59,15 @@ body {
 }
 
 body.home-page {
-  --paper: #fbf1dc;
-  --paper-deep: #f2dfb4;
-  --ink: #1c1a17;
-  --muted: #5a5245;
-  --red: #b8391f;
+  --paper: var(--color-cream);
+  --paper-deep: var(--color-sand);
+  --ink: var(--color-black);
+  --muted: var(--color-brown);
+  --red: var(--color-red);
   --red-dark: #8e241c;
-  --gold: #f1b434;
-  --green: #183d3d;
-  --footer: #183d3d;
+  --gold: var(--color-yellow);
+  --green: var(--color-green);
+  --footer: var(--color-navy);
   color: var(--ink);
   background: var(--paper);
 }
@@ -122,6 +132,7 @@ textarea {
   min-height: 76px;
   padding: 0.75rem max(1.25rem, calc((100% - 1160px) / 2));
   border-bottom: 2px solid var(--ink);
+  color: #8e241c;
   background: var(--paper);
 }
 
@@ -135,7 +146,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
-  color: var(--ink);
+  color: var(--red-dark);
   font-family: var(--font-heading);
   font-size: 1.3rem;
   font-weight: 700;
@@ -165,10 +176,6 @@ textarea {
   width: 24px;
   height: 24px;
   filter: invert(18%) sepia(72%) saturate(3900%) hue-rotate(350deg) brightness(82%) contrast(95%);
-}
-
-.home-page .brand-mark img {
-  filter: invert(77%) sepia(68%) saturate(466%) hue-rotate(2deg) brightness(101%) contrast(96%);
 }
 
 .site-nav ul {

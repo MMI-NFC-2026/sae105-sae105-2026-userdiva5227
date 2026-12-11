@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contactez la ludothèque Le Dé Rouge à Audincourt pour une question, une réservation ou une animation.">
+    <title>Contact — Le Dé Rouge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;800&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Dé Rouge — accueil"><span class="brand-mark" aria-hidden="true"><img src="assets/icons/logo-hexagone.svg" alt=""></span><span>Le Dé Rouge</span></a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-navigation" aria-expanded="false"><img src="assets/icons/menu.svg" alt=""></button>
+      <nav class="site-nav" id="site-navigation" aria-label="Navigation principale"><ul>
+        <li><a href="jeux.html">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul></nav>
+    </header>
+    <main id="contenu" class="wrap">
+      <nav class="breadcrumbs" aria-label="Fil d’Ariane"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Contact</li></ol></nav>
+      <section class="page-intro">
+        <p class="eyebrow">On vous répond sous 48 heures</p>
+        <h1>Contact</h1>
+        <p class="lead">Une question sur un jeu, une table à réserver, une animation pour votre école&nbsp;? Écrivez-nous&nbsp;: nous répondons sous 48 heures.</p>
+      </section>
+      <section class="section--tight contact-layout">
+        <div>
+          <h2>Écrivez-nous</h2>
+          <p>À l’envoi, votre application de messagerie s’ouvrira avec le message préparé pour bonjour@lederouge.fr.</p>
+          <form class="contact-form" id="contact-form" action="mailto:bonjour@lederouge.fr" method="post" enctype="text/plain">
+            <div class="form-field">
+              <label for="name">Nom</label>
+              <input id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Courriel</label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-help" required>
+              <small id="email-help">Pour vous répondre — jamais transmis.</small>
+            </div>
+            <div class="form-field">
+              <label for="phone">Téléphone (facultatif)</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="form-field">
+              <label for="subject">Objet</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choisir un objet</option>
+                <option value="adhesion">Adhésion</option>
+                <option value="jeu">Réserver un jeu</option>
+                <option value="table">Réserver une table</option>
+                <option value="animation">Animation pour un groupe</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div class="form-field form-field--full checkbox-field">
+              <input id="consent" name="consent" type="checkbox" required>
+              <label for="consent">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+            </div>
+            <div class="form-field form-field--full">
+              <button class="button" type="submit">Envoyer le message <img class="button-icon" src="assets/icons/fleche.svg" alt=""></button>
+            </div>
+          </form>
+        </div>
+        <aside class="contact-card">
+          <h2>Nous trouver</h2>
+          <address>
+            <p class="contact-detail"><img src="assets/icons/lieu.svg" alt=""><span>7 place des Halles<br>25400 Audincourt</span></p>
+            <figure class="contact-map"><img src="medias/googlemapslocalisation.png" alt="Carte de localisation de la ludothèque au 7 place des Halles, à Audincourt." loading="lazy"></figure>
+            <p class="contact-detail"><img src="assets/icons/horloge.svg" alt=""><span>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</span></p>
+            <p class="contact-detail"><img src="assets/icons/courriel.svg" alt=""><a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a></p>
+            <p class="contact-detail"><img src="assets/icons/telephone.svg" alt=""><a href="tel:+33353010033">03 53 01 00 33</a></p>
+          </address>
+          <p><a class="contact-detail" href="https://www.openstreetmap.org/search?query=7%20place%20des%20Halles%2C%2025400%20Audincourt" target="_blank" rel="noopener noreferrer"><img src="assets/icons/lieu.svg" alt="">Ouvrir le plan d’accès</a></p>
+        </aside>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <section><h2 class="footer-brand"><img src="assets/icons/logo-hexagone.svg" alt="">Le Dé Rouge</h2><p>Ludothèque associative</p><p>7 place des Halles,<br>25400 Audincourt</p></section>
+        <section><h2>Nous trouver</h2><p>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</p><p><a class="footer-contact" href="mailto:bonjour@lederouge.fr"><img src="assets/icons/courriel.svg" alt="">bonjour@lederouge.fr</a><br><a class="footer-contact" href="tel:+33353010033"><img src="assets/icons/telephone.svg" alt="">03 53 01 00 33</a></p></section>
+        <nav aria-label="Navigation de pied de page"><h2>Explorer</h2><ul class="footer-links"><li><a href="jeux.html">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></nav>
+      </div>
+      <div class="footer-bottom"><div class="wrap"><p>© 2027 Le Dé Rouge — association loi 1901</p></div></div>
+    </footer>
+  </body>
+</html>

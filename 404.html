@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cette page n’existe plus ou a changé d’adresse. Retrouvez les jeux et les informations du Dé Rouge.">
+    <meta name="robots" content="noindex">
+    <title>404 — Page introuvable — Le Dé Rouge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;800&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="error-page">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Dé Rouge — accueil">
+        <span class="brand-mark" aria-hidden="true"><img src="assets/icons/logo-hexagone.svg" alt=""></span>
+        <span>Le Dé Rouge</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-navigation" aria-expanded="false">
+        <img src="assets/icons/menu.svg" alt="">
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="jeux.html">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenu" class="not-found-main">
+      <div class="not-found">
+        <nav class="not-found__breadcrumbs" aria-label="Fil d’Ariane">
+          <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li aria-current="page">Page introuvable</li>
+          </ol>
+        </nav>
+
+        <section class="not-found__message" aria-labelledby="not-found-title">
+          <span class="not-found__label">Erreur 404</span>
+          <p class="not-found__number" aria-hidden="true">404</p>
+          <h1 id="not-found-title">Cette case<br>est vide.</h1>
+          <p class="not-found__description">On dirait qu’une pièce manque au plateau&nbsp;! Cette page n’existe plus ou a changé d’adresse.</p>
+        </section>
+
+        <div class="not-found__return">
+          <a class="not-found__button" href="index.html">
+            <span>Retour à l’accueil</span>
+            <img src="assets/icons/fleche.svg" alt="">
+          </a>
+          <p>Pas de panique&nbsp;: la partie continue.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="not-found-footer">
+      <div class="not-found-footer__brand">
+        <img src="assets/icons/logo-hexagone.svg" alt="">
+        <span>Le Dé Rouge</span>
+      </div>
+      <div class="not-found-footer__details">
+        <p><strong>Ludothèque associative</strong></p>
+        <p>7 place des Halles, 25400 Audincourt</p>
+        <p>mercredi 14 h – 19 h · vendredi 17 h – 22 h · samedi 10 h – 18 h</p>
+      </div>
+      <address class="not-found-footer__contact">
+        <a href="mailto:bonjour@lederouge.fr">
+          <img src="assets/icons/courriel.svg" alt="">
+          bonjour@lederouge.fr
+        </a>
+        <a href="tel:+33353010033">
+          <img src="assets/icons/telephone.svg" alt="">
+          03 53 01 00 33
+        </a>
+      </address>
+      <hr>
+      <nav aria-label="Navigation de pied de page">
+        <ul class="not-found-footer__links">
+          <li><a href="jeux.html">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="not-found-footer__copyright">© 2027 Le Dé Rouge — association loi 1901</p>
+    </footer>
+  </body>
+</html>

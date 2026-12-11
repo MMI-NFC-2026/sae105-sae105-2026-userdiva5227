@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Découvrez une sélection de jeux à emprunter à la ludothèque associative Le Dé Rouge, à Audincourt.">
+    <title>Les jeux — Le Dé Rouge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;800&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Dé Rouge — accueil"><span class="brand-mark" aria-hidden="true"><img src="assets/icons/logo-hexagone.svg" alt=""></span><span>Le Dé Rouge</span></a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-navigation" aria-expanded="false"><img src="assets/icons/menu.svg" alt=""></button>
+      <nav class="site-nav" id="site-navigation" aria-label="Navigation principale"><ul>
+        <li><a href="jeux.html" aria-current="page">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul></nav>
+    </header>
+    <main id="contenu" class="wrap">
+      <nav class="breadcrumbs" aria-label="Fil d’Ariane"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Les jeux</li></ol></nav>
+      <section class="page-intro">
+        <p class="eyebrow">Le catalogue</p>
+        <h1>Les jeux</h1>
+        <p class="lead">Plus de 800 jeux à emprunter&nbsp;: en voici une sélection. Le catalogue complet se consulte sur place.</p>
+      </section>
+      <form class="filter-form" id="game-filters">
+          <fieldset>
+          <legend>Filtrer les jeux</legend>
+          <div class="filter-field">
+            <label for="game-type">Type</label>
+            <select id="game-type" name="type">
+              <option value="all">Tous</option><option value="ambiance">Ambiance</option><option value="cooperatif">Coopératif</option><option value="famille">Famille</option><option value="strategie">Stratégie</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="game-players">Joueurs</label>
+            <select id="game-players" name="joueurs">
+              <option value="all">Tous</option><option value="two">2 joueurs</option><option value="three-five">3 à 5 joueurs</option><option value="six-plus">6 et plus</option>
+            </select>
+          </div>
+          <button class="button" type="submit">Filtrer</button>
+        </fieldset>
+      </form>
+      <p class="result-count" id="game-count" aria-live="polite">6 jeux sélectionnés</p>
+      <div class="card-grid section--tight">
+        <article class="game-card" data-game-card data-type="cooperatif" data-players="5">
+          <img class="game-card__image" src="medias/item-1-lanterne.jpg" alt="Une partie de jeu de société à plusieurs autour d’une grande table." loading="lazy">
+          <div class="game-card__body"><span class="tag">Coopératif</span><h2><a href="lanterne.html">Lanterne</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">2 à 5 joueurs · dès 8 ans</span><span><img src="assets/icons/horloge.svg" alt="">45 min</span></p></div>
+        </article>
+        <article class="game-card" data-game-card data-type="ambiance" data-players="10">
+          <img class="game-card__image" src="medias/item-2-mots-en-fuite.jpg" alt="Des cartes à jouer étalées sur une table pendant une partie animée." loading="lazy">
+          <div class="game-card__body"><span class="tag">Ambiance</span><h2><a href="contact.html?objet=jeu">Mots en fuite</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">4 à 10 joueurs · dès 10 ans</span><span><img src="assets/icons/horloge.svg" alt="">20 min</span></p></div>
+        </article>
+        <article class="game-card" data-game-card data-type="famille" data-players="4">
+          <img class="game-card__image" src="medias/item-3-les-petits-batisseurs.jpg" alt="Des blocs de bois colorés empilés et prêts à construire." loading="lazy">
+          <div class="game-card__body"><span class="tag">Famille</span><h2><a href="contact.html?objet=jeu">Les Petits Bâtisseurs</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">2 à 4 joueurs · dès 6 ans</span><span><img src="assets/icons/horloge.svg" alt="">30 min</span></p></div>
+        </article>
+        <article class="game-card" data-game-card data-type="strategie" data-players="4">
+          <img class="game-card__image" src="medias/item-4-archipel.jpg" alt="Une partie de jeu de stratégie autour d’une carte maritime." loading="lazy">
+          <div class="game-card__body"><span class="tag">Stratégie</span><h2><a href="archipel.html">Archipel</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">2 à 4 joueurs · dès 12 ans</span><span><img src="assets/icons/horloge.svg" alt="">1 h 30</span></p></div>
+        </article>
+        <article class="game-card" data-game-card data-type="famille" data-players="5">
+          <img class="game-card__image" src="medias/item-5-tchou-tchou.jpg" alt="Des dés et des pions colorés pour une partie de Tchou-tchou." loading="lazy">
+          <div class="game-card__body"><span class="tag">Famille</span><h2><a href="contact.html?objet=jeu">Tchou-tchou</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">2 à 5 joueurs · dès 7 ans</span><span><img src="assets/icons/horloge.svg" alt="">40 min</span></p></div>
+        </article>
+        <article class="game-card" data-game-card data-type="strategie" data-players="2">
+          <img class="game-card__image" src="medias/item-6-duel.jpg" alt="Un jeu de stratégie installé entre deux joueurs face à face." loading="lazy">
+          <div class="game-card__body"><span class="tag">Stratégie</span><h2><a href="contact.html?objet=jeu">Duel</a></h2><p class="game-card__meta"><span><img src="assets/icons/groupe.svg" alt="">2 joueurs · dès 10 ans</span><span><img src="assets/icons/horloge.svg" alt="">15 min</span></p></div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <section><h2 class="footer-brand"><img src="assets/icons/logo-hexagone.svg" alt="">Le Dé Rouge</h2><p>Ludothèque associative</p><p>7 place des Halles,<br>25400 Audincourt</p></section>
+        <section><h2>Nous trouver</h2><p>mercredi 14 h – 19 h<br>vendredi 17 h – 22 h<br>samedi 10 h – 18 h</p><p><a class="footer-contact" href="mailto:bonjour@lederouge.fr"><img src="assets/icons/courriel.svg" alt="">bonjour@lederouge.fr</a><br><a class="footer-contact" href="tel:+33353010033"><img src="assets/icons/telephone.svg" alt="">03 53 01 00 33</a></p></section>
+        <nav aria-label="Navigation de pied de page"><h2>Explorer</h2><ul class="footer-links"><li><a href="jeux.html">Les jeux</a></li><li><a href="la-ludotheque.html">La ludothèque</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></nav>
+      </div>
+      <div class="footer-bottom"><div class="wrap"><p>© 2027 Le Dé Rouge — association loi 1901</p></div></div>
+    </footer>
+  </body>
+</html>
